@@ -10,7 +10,7 @@ dependencies = [
     "pyyaml>=6.0",
     "requests>=2.31",
     "shapely>=2.0",
-    "pdfplumber>=0.11",
+    "pdfplumber>=0.11.11",
 ]
 
 [project.optional-dependencies]
